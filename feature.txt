@@ -1,0 +1,173 @@
+QA IMPACT ANALYSER — FEATURE TEST DESCRIPTIONS
+Website: https://www.saucedemo.com
+============================================================
+Copy any feature below and paste into the "New Feature to Test" box
+============================================================
+
+
+------------------------------------------------------------
+FEATURE 1 — CHECKOUT FLOW (Best for presentation)
+------------------------------------------------------------
+Checkout flow:
+- User adds a product to cart
+- Clicks the cart icon
+- Clicks Checkout button
+- Fills in First Name, Last Name, and Zip/Postal Code
+- Clicks Continue
+- Sees order summary with item name, price, and total
+- Clicks Finish
+- Sees order confirmation message "Thank you for your order"
+- Clicks Back Home button and returns to inventory page
+
+
+------------------------------------------------------------
+FEATURE 2 — LOGOUT FUNCTIONALITY
+------------------------------------------------------------
+Logout feature:
+- User is logged in and on the inventory page
+- Clicks the hamburger menu (top left)
+- Menu opens showing: All Items, About, Logout, Reset App State
+- User clicks Logout
+- User is redirected back to the login page
+- User cannot navigate back to inventory without logging in again
+
+
+------------------------------------------------------------
+FEATURE 3 — PRODUCT SORTING
+------------------------------------------------------------
+Product sorting feature:
+- User is on the inventory page
+- Clicks the sort dropdown (top right)
+- Can sort products by Name A to Z
+- Can sort products by Name Z to A
+- Can sort products by Price Low to High
+- Can sort products by Price High to Low
+- Product list updates correctly after each sort selection
+
+
+------------------------------------------------------------
+FEATURE 4 — PRODUCT DETAIL PAGE
+------------------------------------------------------------
+Product detail page feature:
+- User clicks on a product name or image from inventory
+- Product detail page opens showing full product name
+- Product description is visible
+- Product price is displayed correctly
+- Add to Cart button is present on detail page
+- User clicks Add to Cart from detail page
+- Cart badge updates to show 1 item
+- User clicks Back button and returns to inventory page
+
+
+------------------------------------------------------------
+FEATURE 5 — CART MANAGEMENT
+------------------------------------------------------------
+Cart management feature:
+- User adds multiple products to the cart
+- Cart badge shows correct count of items added
+- User opens cart and sees all added items listed
+- Each item shows name, quantity, and price
+- User can remove individual items from cart
+- Cart badge updates after each removal
+- User can continue shopping from cart page
+- Empty cart shows no items
+
+
+------------------------------------------------------------
+FEATURE 6 — PERFORMANCE GLITCH USER
+------------------------------------------------------------
+Performance glitch user login feature:
+- User logs in with username "performance_glitch_user"
+- Login takes longer than standard user but succeeds
+- Inventory page eventually loads with all 6 products
+- Adding to cart may have a delay but works correctly
+- All standard features work despite performance delay
+
+
+------------------------------------------------------------
+FEATURE 7 — VISUAL USER VALIDATION
+------------------------------------------------------------
+Visual user feature:
+- User logs in with username "visual_user"
+- Inventory page loads but some product images may be different
+- Product names and prices remain correct
+- Add to Cart and navigation still function normally
+- Cart and checkout flow work as expected
+
+
+------------------------------------------------------------
+FEATURE 8 — RESET APP STATE
+------------------------------------------------------------
+Reset App State feature:
+- User adds several items to the cart
+- Opens hamburger menu
+- Clicks Reset App State
+- Cart is cleared and badge disappears
+- All Add to Cart buttons reset to default state
+- User remains logged in after reset
+- Inventory page still shows all products normally
+
+
+------------------------------------------------------------
+FEATURE 9 — CHECKOUT FORM VALIDATION
+------------------------------------------------------------
+Checkout form validation feature:
+- User proceeds to checkout with items in cart
+- Clicks Checkout without filling any fields
+- Error message appears: "First Name is required"
+- User fills First Name only and clicks Continue
+- Error message appears: "Last Name is required"
+- User fills Last Name only and clicks Continue
+- Error message appears: "Postal Code is required"
+- User fills all fields correctly and proceeds successfully
+
+
+------------------------------------------------------------
+FEATURE 10 — ABOUT PAGE NAVIGATION
+------------------------------------------------------------
+About page navigation feature:
+- User is logged in on inventory page
+- Opens hamburger menu
+- Clicks About
+- User is redirected to the Sauce Labs website
+- External page opens correctly
+- User navigates back to the app
+
+
+------------------------------------------------------------
+FEATURE 11 — MULTI ITEM CHECKOUT
+------------------------------------------------------------
+Multi item checkout feature:
+- User adds 3 or more items to the cart
+- Opens cart and verifies all items are listed
+- Proceeds to checkout
+- Fills in valid shipping information
+- Clicks Continue to order summary
+- Order summary shows all items with individual prices
+- Total price is sum of all item prices
+- Tax is calculated and shown separately
+- User completes order successfully
+
+
+------------------------------------------------------------
+FEATURE 12 — BURGER MENU NAVIGATION
+------------------------------------------------------------
+Burger menu navigation feature:
+- Hamburger menu icon is visible on all pages after login
+- Clicking menu opens a sidebar with navigation options
+- All Items link navigates back to inventory page
+- About link opens external Sauce Labs website
+- Logout link ends the session and returns to login page
+- Reset App State clears cart and resets button states
+- Menu can be closed by clicking X button
+
+
+============================================================
+TIPS FOR BEST DEMO RESULTS
+============================================================
+1. Feature 1 (Checkout Flow) gives the most impressive generated code
+2. Feature 9 (Form Validation) shows the most coverage gaps
+3. Feature 3 (Product Sorting) is quick and clean for a short demo
+4. Always check the "Generated Code" tab — it shows a full Java class
+5. Download the report after each run to show your team
+============================================================
